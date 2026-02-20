@@ -1,0 +1,27 @@
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Python / conda
+.env
+.venv/
+.conda/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# R
+.Rhistory
+.RData
+.Rproj.user/
+
+# Tools / temp
+.mplconfig/
+.claude/
+
+# Data artifacts (regenerate via ch6_data_pipeline.ipynb)
+*.csv
